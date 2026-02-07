@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Rose Day Nini 🌹</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffe6ee;
+  text-align: center;
+  padding-top: 60px;
+}
+
+h1 {
+  color: #c2185b;
+}
+
+.roses {
+  margin-top: 40px;
+}
+
+.rose {
+  font-size: 45px;
+  margin: 15px;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.message {
+  font-size: 20px;
+  margin-top: 30px;
+  color: #333;
+}
+
+button {
+  margin-top: 25px;
+  padding: 10px 25px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Rose Day Nini 🌹</h1>
+<p>Click on a rose</p>
+
+<div id="rosePage" class="roses">
+  <div class="rose" onclick="showMessage(1)">🌹 Click me</div>
+  <div class="rose" onclick="showMessage(2)">🌹 Click me</div>
+  <div class="rose" onclick="showMessage(3)">🌹 Click me</div>
+</div>
+
+<div id="messagePage" style="display:none;">
+  <div class="message" id="msg"></div>
+  <button onclick="goBack()">Back 🌹</button>
+</div>
+
+<script>
+const messages = [
+  "You are my baby booby 😌",
+  "You are my favourite baby booby ❤️",
+  "अब मुझे भूख लग रही है 🤭"
+];
+
+function showMessage(num){
+  document.getElementById("rosePage").style.display = "none";
+  document.getElementById("messagePage").style.display = "block";
+  document.getElementById("msg").innerText = messages[num-1];
+}
+
+function goBack(){
+  document.getElementById("messagePage").style.display = "none";
+  document.getElementById("rosePage").style.display = "block";
+}
+</script>
+
+</body>
+</html>
